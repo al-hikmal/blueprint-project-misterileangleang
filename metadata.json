@@ -1,0 +1,6 @@
+{
+  "name": "Leang-Leang 2D Level Design Blueprint",
+  "description": "Interactive 2D top-down technical blueprint of Taman Arkeologi Leang-Leang, Maros combining Google Earth survey boundaries and BPCB Sulsel official site layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

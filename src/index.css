@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0a192f;
+    color: #e2e8f0;
+    font-family: var(--font-sans);
+  }
+}
+
+.blueprint-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.blueprint-scroll::-webkit-scrollbar-track {
+  background: #0a192f;
+}
+
+.blueprint-scroll::-webkit-scrollbar-thumb {
+  background: #1e3a5f;
+  border-radius: 3px;
+}
+
+.blueprint-scroll::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
